@@ -1,0 +1,8 @@
+data
+*.csv
+*.parquet
+.env
+.venv/
+.venv3.12/
+__pycache__/
+*.pyc
